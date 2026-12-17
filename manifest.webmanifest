@@ -1,0 +1,17 @@
+{
+  "name": "ḤIFẒĪ — Hafalan Matan Ilmiah",
+  "short_name": "ḤIFẒĪ",
+  "description": "Aplikasi hafalan matan ilmiah dengan penghitung pengulangan dan murojaah harian.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef3fb",
+  "theme_color": "#2563eb",
+  "lang": "id",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
