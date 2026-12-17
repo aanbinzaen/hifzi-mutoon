@@ -442,7 +442,7 @@ function streak(){let c=0;const d=new Date();if(!(st.log[dstr(d)]||{}).r)d.setDa
 
 /* ---------- view state ---------- */
 let tab='home',sub=null; // sub: {type:'list'} | {type:'drill',n,step,count,mode} | {type:'rev',...}
-let ttsNS=null;const AUD={arbain:1,umdah:1};const AP={on:false,run:0,el:null};window.HZ_AP=AP;
+let ttsNS=null;const AUD={arbain:1,umdah:1,adhkar:1};const AP={on:false,run:0,el:null};window.HZ_AP=AP;
 const $=s=>document.querySelector(s);
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),1800)};
 const ico={
